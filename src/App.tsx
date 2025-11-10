@@ -15,6 +15,10 @@ import Properties from "./pages/Properties";
 import About from "./pages/About";
 import Testimonials from "./pages/Testimonials";
 import Contact from "./pages/Contact";
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import CookieConsent from '@/components/CookieConsent';
+import StickyCTA from '@/components/StickyCTA';
 
 const queryClient = new QueryClient();
 
@@ -25,7 +29,11 @@ const rootRoute = createRootRoute({
       <TooltipProvider>
         <Toaster />
         <Sonner />
+        <Header />
         <Outlet />
+        <Footer />
+        <CookieConsent />
+        <StickyCTA />
       </TooltipProvider>
     </QueryClientProvider>
   ),
